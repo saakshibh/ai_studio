@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+shap_e_model_cache/
+*.obj
+*.tmp
+*.pt
